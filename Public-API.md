@@ -1,3 +1,5 @@
+This page documents the public API changes in TurboWarp/scratch-vm compared to LLK/scratch-vm
+
 ## Runtime.setFramerate / VirtualMachine.setFramerate
 
 setCompatibilityMode is deprecated (but still works) in favor of generic setFramerate methods.
