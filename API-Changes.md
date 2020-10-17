@@ -1,0 +1,20 @@
+## Runtime.setFramerate / VirtualMachine.setFramerate
+
+setCompatibilityMode is deprecated (but still works) in favor of generic setFramerate methods.
+
+```js
+runtime.setFramerate(60);
+```
+
+There is an event for framerate changes on Runtime and VirtualMachine: FRAMERATE_CHANGED (called with FPS)
+
+## Runtime.setCompilerOptions / VirtualMachine.setCompilerOptions
+
+This lets you change the behavior of the compiler. This method takes an object with the following arguments:
+
+ - enabled (boolean; default true) - controls whether the JIT compiler is enabled
+ - warpTimer (boolean; default false) - controls whether to use a warp timer to limit how long warp scripts can run. Can have significant performance impact.
+
+This method accepts partial objects. You can send an object with only { enabled: false } and it will not change any other propeties.
+
+There is an event for option changes on Runtime and VirtualMachine: COMPILER_OPTIONS_CHANGED (called with current options)
