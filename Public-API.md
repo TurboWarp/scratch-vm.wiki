@@ -1,4 +1,6 @@
-This page documents the public API changes in TurboWarp/scratch-vm compared to LLK/scratch-vm
+This page documents the public API changes in TurboWarp/scratch-vm compared to LLK/scratch-vm.
+
+Any public-facing API in LLK/scratch-vm *should* work just fine in TurboWarp/scratch-vm, anything that doesn't is a bug.
 
 ## Runtime.setFramerate / VirtualMachine.setFramerate
 
@@ -17,6 +19,13 @@ This lets you change the behavior of the compiler. This method takes an object w
  - enabled (boolean; default true) - controls whether the JIT compiler is enabled
  - warpTimer (boolean; default false) - controls whether to use a warp timer to limit how long warp scripts can run. Can have significant performance impact.
 
-This method accepts partial objects. You can send an object with only { enabled: false } and it will not change any other propeties.
+This method accepts partial objects. You can send an object with only { enabled: false } and it will not change any other properties.
+
+```js
+runtime.setCompilerOptions({
+  enabled: true,
+  warpTimer: true
+)}
+```
 
 There is an event for option changes on Runtime and VirtualMachine: COMPILER_OPTIONS_CHANGED (called with current options)
