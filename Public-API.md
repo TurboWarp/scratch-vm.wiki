@@ -23,9 +23,9 @@ This lets you change the behavior of the compiler. This method takes an object w
 runtime.setCompilerOptions({
   enabled: true,
   warpTimer: true
-)}
+});
+// Partial updates are also supported -- this will only change `enabled` and not any other properties
+runtime.setCompilerOptions({ enabled: false });
 ```
-
-This method also accepts partial objects. A call with the object `{ enabled: false }` will not change any other properties.
 
 There is an event for option changes on Runtime and VirtualMachine: COMPILER_OPTIONS_CHANGED (called with current options)
