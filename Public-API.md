@@ -1,6 +1,6 @@
 This page documents the public API changes in TurboWarp/scratch-vm compared to LLK/scratch-vm.
 
-Any public-facing API in LLK/scratch-vm *should* work just fine in TurboWarp/scratch-vm, anything that doesn't is a bug.
+Any public-facing API in LLK/scratch-vm *should* work just fine in TurboWarp/scratch-vm. Anything that doesn't is a bug.
 
 ## Runtime.setFramerate / VirtualMachine.setFramerate
 
@@ -10,7 +10,7 @@ setCompatibilityMode is deprecated (but still works) in favor of generic setFram
 runtime.setFramerate(60);
 ```
 
-There is an event for framerate changes on Runtime and VirtualMachine: FRAMERATE_CHANGED (called with FPS)
+There is an event for framerate changes on Runtime and VirtualMachine: FRAMERATE_CHANGED (called with new framerate)
 
 ## Runtime.setCompilerOptions / VirtualMachine.setCompilerOptions
 
