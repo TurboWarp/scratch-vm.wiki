@@ -29,3 +29,11 @@ runtime.setCompilerOptions({ enabled: false });
 ```
 
 There is an event for option changes on Runtime and VirtualMachine: COMPILER_OPTIONS_CHANGED (called with current options)
+
+## Runtime.stop / VirtualMachine.stop
+
+stop stops the tick loop. This does not touch the active thread list. Anything currently active will be resumed when start is called again.
+
+## COMPILE_ERROR event
+
+A COMPILE_ERROR is fired on Runtime and VirtualMachine when a script couldn't be compiled.
